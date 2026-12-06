@@ -1,73 +1,74 @@
+**English** | [Deutsch](README.de.md)
+
 # Claw Launcher
 
-Vollbild-Launcher für den **MSI Claw 8 AI+** unter Windows 11. Alle Spiele an einem Ort, komplett mit dem Controller bedienbar, dazu Leistung, Lüfter und FPS direkt im Spiel.
+Full-screen game launcher for the **MSI Claw 8 AI+** on Windows 11. All your games in one place, fully usable with the controller, with power, fan and FPS controls right inside the game.
 
-*Full-screen, controller-first game launcher for the MSI Claw 8 AI+ on Windows 11. The interface is in German.*
+### [⬇ Download the latest version](https://github.com/Pyresoul/claw-launcher-releases/releases/latest)
 
-### [⬇ Neueste Version herunterladen](https://github.com/Pyresoul/claw-launcher-releases/releases/latest)
+![Library](images/en/library.png)
 
-![Bibliothek](images/bibliothek.png)
+## Features
 
-## Funktionen
+**Library**
+- Games from Steam, Epic, GOG, EA, Battle.net and Ubisoft, plus your own entries and retro games with one tab per console
+- Covers and backgrounds load automatically
+- Tabs for recently played games and favorites, hide games, search with an on-screen keyboard
+- Install, update and start emulators; their saves are backed up automatically
 
-**Bibliothek**
-- Spiele aus Steam, Epic, GOG, EA, Battle.net und Ubisoft, dazu eigene Einträge und Retro-Spiele mit einem Tab pro Konsole
-- Cover und Hintergründe werden automatisch geladen
-- Tabs für zuletzt gespielte Spiele und Favoriten, Spiele ausblenden, Suche mit Bildschirmtastatur
-- Emulatoren installieren, aktualisieren und starten; ihre Spielstände werden automatisch gesichert
+**In the game: the quick menu**
+- Power from 8 to 30 W, separate for battery and charger
+- FPS limit, refresh rate and fan level
+- Auto TDP: adjusts the watts so the game just reaches its target FPS
+- Brightness, volume, Wi-Fi and Bluetooth, end a game that hangs
+- Power, FPS limit, refresh rate and fan level are saved per game and reset after playing
 
-**Im Spiel: das Schnellmenü**
-- Leistung von 8 bis 30 W, getrennt für Akku und Netzteil
-- FPS-Limit, Bildwiederholrate und Lüfterstufe
-- Auto-TDP: regelt die Watt so, dass das Spiel seine Ziel-FPS gerade erreicht
-- Helligkeit, Lautstärke, WLAN und Bluetooth, hängendes Spiel beenden
-- Leistung, FPS-Limit, Bildwiederholrate und Lüfterstufe werden pro Spiel gespeichert und nach dem Spielen zurückgesetzt
+**Also**
+- Overlay with FPS, CPU temperature and power draw
+- Screenshots and clips with a button combination, shown in their own tab
+- Charge limit (60 or 80 %) and battery health
+- Updates from within the launcher
+- English and German (English from version 0.1.6)
 
-**Außerdem**
-- Overlay mit FPS, CPU-Temperatur und Verbrauch
-- Screenshots und Clips per Tastenkombination, mit eigenem Tab
-- Ladegrenze (60 oder 80 %) und Akku-Zustand
-- Updates direkt aus dem Launcher
-
-| Schnellmenü | Spielseite |
+| Quick menu | Game page |
 |---|---|
-| ![Schnellmenü](images/schnellmenue.png) | ![Spielseite](images/spielseite.png) |
-| **Overlay** | **Einstellungen** |
-| ![Overlay](images/overlay.png) | ![Einstellungen](images/einstellungen.png) |
+| ![Quick menu](images/en/quick-menu.png) | ![Game page](images/en/game-page.png) |
+| **Overlay** | **Settings** |
+| ![Overlay](images/en/overlay.png) | ![Settings](images/en/settings.png) |
 
 ## Installation
 
-1. [Neueste Version](https://github.com/Pyresoul/claw-launcher-releases/releases/latest) herunterladen: die Datei `ClawLauncher_…_x64-setup.exe`.
-2. Installer starten und die Windows-Abfrage bestätigen. Der Installer hat kein Microsoft-Zertifikat, deshalb kann Windows vor einer unbekannten App warnen.
-3. Claw Launcher starten. Er startet danach mit Windows; das lässt sich in den Einstellungen abschalten.
+1. Download `ClawLauncher_…_x64-setup.exe` from the [latest version](https://github.com/Pyresoul/claw-launcher-releases/releases/latest).
+2. Run the installer and confirm the Windows prompt. The installer has no Microsoft certificate, so Windows may warn about an unknown app.
+3. Start Claw Launcher. From then on it starts with Windows; you can turn that off in the settings.
 
-Neue Versionen meldet der Launcher selbst. Die Menü-Taste in der Bibliothek installiert sie.
+The launcher tells you about new versions. The Menu button in the library installs them.
 
-**Bitte nur 0.1.5 oder neuer verwenden.** Ältere Versionen haben eine Sicherheitslücke, über die andere Programme auf dem Gerät Adminrechte bekommen können.
+**Please only use 0.1.5 or newer.** Older versions have a security hole that lets other programs on the device gain admin rights.
 
-## Steuerung
+## Controls
 
-| Taste | Wirkung |
+| Button | What it does |
 |---|---|
-| Claw-Taste oder View + Menü (1 s halten) | Schnellmenü im Spiel, sonst Bibliothek |
+| Claw button or View + Menu (hold 1 s) | Quick menu in a game, otherwise the library |
 | View + Y | Screenshot |
-| View + X | Clip der letzten 30 Sekunden (Hintergrundaufnahme in den Einstellungen einschalten) |
-| LB / RB | Tab wechseln |
-| A / B | Auswählen / Zurück |
-| Y | Suchen; auf der Spielseite: Favorit |
-| X | Leistung (auf der Spielseite) |
+| View + X | Clip of the last 30 seconds (turn on background recording in the settings) |
+| LB / RB | Switch tabs |
+| A / B | Select / back |
+| Y | Search; on the game page: favorite |
+| X | Power (on the game page) |
 
-Die ganze Liste steht im Launcher unter Einstellungen → Tastenkürzel.
+The full list is in the launcher under Settings → Shortcuts.
 
-## Gut zu wissen
+## Good to know
 
-- **Getestet nur auf einem MSI Claw 8 AI+.** Der Launcher ändert Lüfterkurve, Leistungsgrenze und Ladegrenze des Geräts. Auf anderer Hardware kann das fehlschlagen oder falsche Werte setzen. Benutzung auf eigene Gefahr.
-- Leistung und Auto-TDP brauchen die Hintergrunddienste von MSI Center M.
-- Lüfter, Ladegrenze, FPS-Messung und die Reparatur des MSI-Dienstes laufen über kleine Hilfsaufgaben mit Adminrechten. Der Launcher selbst und die Spiele laufen ohne.
-- Beim Start übernimmt der Launcher die Claw-Taste (`msi-mcm:`-Links).
-- Es sind keine Spiele, ROMs, BIOS-Dateien oder Schlüssel enthalten.
-- Der Launcher fragt im Internet nur Cover und Spielinfos (Steam, libretro, mit eigenem Schlüssel SteamGridDB), Emulator-Downloads und eigene Updates ab.
+- **Only tested on one MSI Claw 8 AI+.** The launcher changes the device's fan curve, power limit and charge limit. On other hardware this can fail or set wrong values. Use at your own risk.
+- Power and Auto TDP need the background services of MSI Center M.
+- Fan, charge limit, FPS measurement and the MSI service repair run through small helper tasks with admin rights. The launcher itself and your games run without them.
+- When it starts, the launcher takes over the Claw button (`msi-mcm:` links).
+- No games, ROMs, BIOS files or keys are included.
+- The launcher only goes online for covers and game info (Steam, libretro, and SteamGridDB with your own key), emulator downloads and its own updates.
 
-Dieses Repository enthält nur die fertigen Installer, nicht den Quellcode.
+This repository only contains the finished installers, not the source code.
 
-Die Screenshots zeigen eine Beispiel-Bibliothek. Spielgrafiken und Marken gehören ihren jeweiligen Inhabern. Dies ist ein privates Projekt und hat keine Verbindung zu MSI, Valve oder anderen genannten Firmen.
+The screenshots show an example library. Game artwork and trademarks belong to their respective owners. This is a private project and is not affiliated with MSI, Valve or any other company mentioned.
