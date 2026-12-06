@@ -73,6 +73,7 @@ The full list is in the launcher under Settings → Shortcuts.
 
 - The [source code](https://github.com/Pyresoul/claw-launcher) is public.
 - From 0.1.7, GitHub builds the installers from that code, not a private PC. Check your download: `gh attestation verify ClawLauncher_X.Y.Z_x64-setup.exe --repo Pyresoul/claw-launcher`
+- [VirusTotal result for 0.1.7](https://www.virustotal.com/gui/file/7dbb5f89570150133e78b59c7551a4a86bc55737e7b54143e7476609f4fe524e): 3 of 69 scanners flagged it on 6 December 2026 (CrowdStrike, MaxSecure, SecureAge). Their labels are generic and name no known malware, so these are probably false alarms, which are common for new unsigned installers. Microsoft, Kaspersky, BitDefender and ESET found nothing.
 - What runs with admin rights and why is listed in the [source README](https://github.com/Pyresoul/claw-launcher#what-it-does-to-your-device).
 
 The screenshots show an example library. Game artwork and trademarks belong to their respective owners. This is a private project and is not affiliated with MSI, Valve or any other company mentioned.
