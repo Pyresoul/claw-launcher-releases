@@ -62,13 +62,17 @@ Die ganze Liste steht im Launcher unter Einstellungen → Tastenkürzel.
 
 ## Gut zu wissen
 
-- **Getestet nur auf einem MSI Claw 8 AI+.** Der Launcher ändert Lüfterkurve, Leistungsgrenze und Ladegrenze des Geräts. Auf anderer Hardware kann das fehlschlagen oder falsche Werte setzen. Benutzung auf eigene Gefahr.
+- **Getestet nur auf einem MSI Claw 8 AI+.** Der Launcher ändert Lüfterkurve, Leistungsgrenze und Ladegrenze des Geräts. Ab 0.1.7 sind diese Funktionen auf jedem anderen Gerät abgeschaltet. Benutzung auf eigene Gefahr.
 - Leistung und Auto-TDP brauchen die Hintergrunddienste von MSI Center M.
 - Lüfter, Ladegrenze, FPS-Messung und die Reparatur des MSI-Dienstes laufen über kleine Hilfsaufgaben mit Adminrechten. Der Launcher selbst und die Spiele laufen ohne.
 - Beim Start übernimmt der Launcher die Claw-Taste (`msi-mcm:`-Links).
 - Es sind keine Spiele, ROMs, BIOS-Dateien oder Schlüssel enthalten.
 - Der Launcher fragt im Internet nur Cover und Spielinfos (Steam, libretro, mit eigenem Schlüssel SteamGridDB), Emulator-Downloads und eigene Updates ab.
 
-Dieses Repository enthält nur die fertigen Installer, nicht den Quellcode.
+## Ist das sicher?
+
+- Der [Quellcode](https://github.com/Pyresoul/claw-launcher) ist öffentlich.
+- Ab 0.1.7 baut GitHub die Installer aus diesem Code, kein privater PC. Download prüfen: `gh attestation verify ClawLauncher_X.Y.Z_x64-setup.exe --repo Pyresoul/claw-launcher`
+- Was mit Adminrechten läuft und warum, steht in der [README des Quellcodes](https://github.com/Pyresoul/claw-launcher#what-it-does-to-your-device).
 
 Die Screenshots zeigen eine Beispiel-Bibliothek. Spielgrafiken und Marken gehören ihren jeweiligen Inhabern. Dies ist ein privates Projekt und hat keine Verbindung zu MSI, Valve oder anderen genannten Firmen.

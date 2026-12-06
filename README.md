@@ -62,13 +62,17 @@ The full list is in the launcher under Settings → Shortcuts.
 
 ## Good to know
 
-- **Only tested on one MSI Claw 8 AI+.** The launcher changes the device's fan curve, power limit and charge limit. On other hardware this can fail or set wrong values. Use at your own risk.
+- **Only tested on one MSI Claw 8 AI+.** The launcher changes the device's fan curve, power limit and charge limit. From 0.1.7 these features are switched off on any other device. Use at your own risk.
 - Power and Auto TDP need the background services of MSI Center M.
 - Fan, charge limit, FPS measurement and the MSI service repair run through small helper tasks with admin rights. The launcher itself and your games run without them.
 - When it starts, the launcher takes over the Claw button (`msi-mcm:` links).
 - No games, ROMs, BIOS files or keys are included.
 - The launcher only goes online for covers and game info (Steam, libretro, and SteamGridDB with your own key), emulator downloads and its own updates.
 
-This repository only contains the finished installers, not the source code.
+## Is this safe?
+
+- The [source code](https://github.com/Pyresoul/claw-launcher) is public.
+- From 0.1.7, GitHub builds the installers from that code, not a private PC. Check your download: `gh attestation verify ClawLauncher_X.Y.Z_x64-setup.exe --repo Pyresoul/claw-launcher`
+- What runs with admin rights and why is listed in the [source README](https://github.com/Pyresoul/claw-launcher#what-it-does-to-your-device).
 
 The screenshots show an example library. Game artwork and trademarks belong to their respective owners. This is a private project and is not affiliated with MSI, Valve or any other company mentioned.
