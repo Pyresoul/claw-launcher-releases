@@ -83,7 +83,7 @@ Die ganze Liste steht im Launcher unter Einstellungen → Tastenkürzel.
 
 - Der [Quellcode](https://github.com/Pyresoul/claw-launcher) ist öffentlich.
 - Ab 0.1.7 baut GitHub die Installer aus diesem Code, kein privater PC. Download prüfen: `gh attestation verify ClawLauncher_X.Y.Z_x64-setup.exe --repo Pyresoul/claw-launcher`
-- [VirusTotal-Ergebnis für 0.1.7](https://www.virustotal.com/gui/file/7dbb5f89570150133e78b59c7551a4a86bc55737e7b54143e7476609f4fe524e): 3 von 69 Scannern schlugen am 6. Dezember 2026 an (CrowdStrike, MaxSecure, SecureAge). Die Meldungen sind allgemein und nennen keine bekannte Schadsoftware, es sind also wahrscheinlich Fehlalarme, wie sie bei neuen, unsignierten Installern häufig sind. Microsoft, Kaspersky, BitDefender und ESET fanden nichts.
+- [VirusTotal-Ergebnis für 0.1.8](https://www.virustotal.com/gui/file/3106180c648965ddf27ebe5ab3b9160d505731d50327a4643f27b68d59a68f2c): 3 von 69 Scannern schlugen am 7. Dezember 2026 an (CrowdStrike, MaxSecure, SecureAge). Die Meldungen sind allgemein und nennen keine bekannte Schadsoftware, es sind also wahrscheinlich Fehlalarme, wie sie bei neuen, unsignierten Installern häufig sind. Microsoft, Kaspersky, BitDefender und ESET fanden nichts.
 - Was mit Adminrechten läuft und warum, steht in der [README des Quellcodes](https://github.com/Pyresoul/claw-launcher#what-it-does-to-your-device).
 
 Die Screenshots zeigen eine Beispiel-Bibliothek. Spielgrafiken und Marken gehören ihren jeweiligen Inhabern. Dies ist ein privates Projekt und hat keine Verbindung zu MSI, Valve oder anderen genannten Firmen.
