@@ -6,33 +6,41 @@ Full-screen game launcher for the **MSI Claw 8 AI+** on Windows 11. All your gam
 
 ### [⬇ Download the latest version](https://github.com/Pyresoul/claw-launcher-releases/releases/latest)
 
-![Library](images/en/library.png)
+![Start](images/en/start.png)
 
 ## Features
 
 **Library**
 - Games from Steam, Epic, GOG, EA, Battle.net and Ubisoft, plus your own entries and retro games with one tab per console
-- Covers and backgrounds load automatically
-- Tabs for recently played games and favorites, hide games, search with an on-screen keyboard
+- Start page to continue where you left off, trailers on the game page, random pick from games you never started
+- Steam achievements without signing in, RetroAchievements with your account
+- Install and uninstall Steam games, see running downloads
+- Own collections, favorites, play time statistics
+- Current covers in high resolution; choose others from SteamGridDB (free key) or your own pictures
 - Install, update and start emulators; their saves are backed up automatically
 
 **In the game: the quick menu**
-- Power from 8 to 30 W, separate for battery and charger
-- FPS limit, refresh rate and fan level
+- Power from 8 to 30 W, separate for battery and charger, FPS limit, refresh rate and fan level, saved per game
 - Auto TDP: adjusts the watts so the game just reaches its target FPS
+- Battery goal: "last another 3 hours", the launcher adjusts power and FPS
 - Brightness, volume, Wi-Fi and Bluetooth, end a game that hangs
-- Power, FPS limit, refresh rate and fan level are saved per game and reset after playing
+- If you like, on the right MSI key
+
+**Freeze a game:** switch to the library and the game stops exactly where it is, without using CPU or GPU. Never with anti-cheat, off by default for online games.
 
 **Also**
 - Overlay with FPS, CPU temperature and power draw
-- Screenshots and clips with a button combination, shown in their own tab
+- Screenshots and clips with a button combination
 - Charge limit (60 or 80 %) and battery health
-- Updates from within the launcher
-- English and German (English from version 0.1.6)
+- Six colour themes, your own background, stick light in the colour of the game
+- Game profiles shared by other Claw owners
+- English and German
 
-| Quick menu | Game page |
+| Library | Game page |
 |---|---|
-| ![Quick menu](images/en/quick-menu.png) | ![Game page](images/en/game-page.png) |
+| ![Library](images/en/library.png) | ![Game page](images/en/game-page.png) |
+| **Quick menu** | **Statistics** |
+| ![Quick menu](images/en/quick-menu.png) | ![Statistics](images/en/statistics.png) |
 | **Overlay** | **Settings** |
 | ![Overlay](images/en/overlay.png) | ![Settings](images/en/settings.png) |
 
@@ -42,7 +50,7 @@ Full-screen game launcher for the **MSI Claw 8 AI+** on Windows 11. All your gam
 2. Run the installer and confirm the Windows prompt. The installer has no Microsoft certificate, so Windows may warn about an unknown app.
 3. Start Claw Launcher. From then on it starts with Windows; you can turn that off in the settings.
 
-The launcher tells you about new versions. The Menu button in the library installs them.
+The launcher tells you about new versions. The Menu button opens the settings, where you install them.
 
 **Please only use 0.1.5 or newer.** Older versions have a security hole that lets other programs on the device gain admin rights.
 
@@ -50,13 +58,15 @@ The launcher tells you about new versions. The Menu button in the library instal
 
 | Button | What it does |
 |---|---|
-| Claw button or View + Menu (hold 1 s) | Quick menu in a game, otherwise the library |
-| View + Y | Screenshot |
-| View + X | Clip of the last 30 seconds (turn on background recording in the settings) |
-| LB / RB | Switch tabs |
+| Claw button | Quick menu in a game, otherwise the library. With the quick menu on the right key: switches between game and library |
+| Right MSI key | MSI menu, or the Claw quick menu (choose in the settings) |
+| View + Menu (hold 1 s) | Quick menu in a game, otherwise the library |
+| View + Y / View + X | Screenshot / clip of the last 30 seconds (turn on background recording in the settings) |
+| LB / RB | Switch tabs; RB on the game page: achievements |
 | A / B | Select / back |
 | Y | Search; on the game page: favorite |
 | X | Power (on the game page) |
+| Menu | Settings; on the game page: cover, collections, freezing, uninstall |
 
 The full list is in the launcher under Settings → Shortcuts.
 
@@ -64,10 +74,10 @@ The full list is in the launcher under Settings → Shortcuts.
 
 - **Only tested on one MSI Claw 8 AI+.** The launcher changes the device's fan curve, power limit and charge limit. From 0.1.7 these features are switched off on any other device. Use at your own risk.
 - Power and Auto TDP need the background services of MSI Center M.
-- Fan, charge limit, FPS measurement and the MSI service repair run through small helper tasks with admin rights. The launcher itself and your games run without them.
+- Fan, charge limit, FPS measurement, the right MSI key and the MSI service repair run through small helper tasks with admin rights. The launcher itself and your games run without them.
 - When it starts, the launcher takes over the Claw button (`msi-mcm:` links).
 - No games, ROMs, BIOS files or keys are included.
-- The launcher only goes online for covers and game info (Steam, libretro, and SteamGridDB with your own key), emulator downloads and its own updates.
+- The launcher goes online for covers, trailers and game info (Steam, libretro, SteamGridDB with your own key), average play times (SteamSpy), RetroAchievements if you connect an account, shared profiles (GitHub), emulator downloads and its own updates. No telemetry.
 
 ## Is this safe?
 

@@ -6,35 +6,43 @@ Vollbild-Launcher für den **MSI Claw 8 AI+** unter Windows 11. Alle Spiele an e
 
 ### [⬇ Neueste Version herunterladen](https://github.com/Pyresoul/claw-launcher-releases/releases/latest)
 
-![Bibliothek](images/de/bibliothek.png)
+![Start](images/de/start.png)
 
 ## Funktionen
 
 **Bibliothek**
 - Spiele aus Steam, Epic, GOG, EA, Battle.net und Ubisoft, dazu eigene Einträge und Retro-Spiele mit einem Tab pro Konsole
-- Cover und Hintergründe werden automatisch geladen
-- Tabs für zuletzt gespielte Spiele und Favoriten, Spiele ausblenden, Suche mit Bildschirmtastatur
+- Startseite zum Weiterspielen, Trailer auf der Spielseite, Zufallsvorschlag aus nie gestarteten Spielen
+- Steam-Erfolge ohne Anmeldung, RetroAchievements mit deinem Konto
+- Steam-Spiele installieren und löschen, laufende Downloads sehen
+- Eigene Sammlungen, Favoriten, Spielzeit-Statistik
+- Aktuelle Cover in hoher Auflösung; andere von SteamGridDB (kostenloser Schlüssel) oder aus eigenen Bildern wählen
 - Emulatoren installieren, aktualisieren und starten; ihre Spielstände werden automatisch gesichert
 
 **Im Spiel: das Schnellmenü**
-- Leistung von 8 bis 30 W, getrennt für Akku und Netzteil
-- FPS-Limit, Bildwiederholrate und Lüfterstufe
+- Leistung von 8 bis 30 W, getrennt für Akku und Netzteil, FPS-Limit, Bildwiederholrate und Lüfterstufe, pro Spiel gespeichert
 - Auto-TDP: regelt die Watt so, dass das Spiel seine Ziel-FPS gerade erreicht
-- Helligkeit, Lautstärke, WLAN und Bluetooth, hängendes Spiel beenden
-- Leistung, FPS-Limit, Bildwiederholrate und Lüfterstufe werden pro Spiel gespeichert und nach dem Spielen zurückgesetzt
+- Akku-Ziel: „noch 3 Stunden“, der Launcher regelt Leistung und FPS
+- Helligkeit, Lautstärke, WLAN und Bluetooth, hängende Spiele beenden
+- Auf Wunsch auf der rechten MSI-Taste
+
+**Spiel einfrieren:** Wechsle in die Bibliothek, und das Spiel bleibt genau dort stehen, ohne CPU oder GPU zu nutzen. Nie mit Anti-Cheat, bei Online-Spielen von Haus aus aus.
 
 **Außerdem**
 - Overlay mit FPS, CPU-Temperatur und Verbrauch
-- Screenshots und Clips per Tastenkombination, mit eigenem Tab
+- Screenshots und Clips per Tastenkombination
 - Ladegrenze (60 oder 80 %) und Akku-Zustand
-- Updates direkt aus dem Launcher
-- Deutsch und Englisch (Englisch ab Version 0.1.6)
+- Sechs Farbthemen, eigener Hintergrund, Stick-Licht in der Farbe des Spiels
+- Spielprofile von anderen Claw-Besitzern
+- Deutsch und Englisch
 
-| Schnellmenü | Spielseite |
+| Bibliothek | Spielseite |
 |---|---|
-| ![Schnellmenü](images/de/schnellmenue.png) | ![Spielseite](images/de/spielseite.png) |
+| ![Bibliothek](images/de/library.png) | ![Spielseite](images/de/game-page.png) |
+| **Schnellmenü** | **Statistik** |
+| ![Schnellmenü](images/de/quick-menu.png) | ![Statistik](images/de/statistics.png) |
 | **Overlay** | **Einstellungen** |
-| ![Overlay](images/de/overlay.png) | ![Einstellungen](images/de/einstellungen.png) |
+| ![Overlay](images/de/overlay.png) | ![Einstellungen](images/de/settings.png) |
 
 ## Installation
 
@@ -42,21 +50,23 @@ Vollbild-Launcher für den **MSI Claw 8 AI+** unter Windows 11. Alle Spiele an e
 2. Installer starten und die Windows-Abfrage bestätigen. Der Installer hat kein Microsoft-Zertifikat, deshalb kann Windows vor einer unbekannten App warnen.
 3. Claw Launcher starten. Er startet danach mit Windows; das lässt sich in den Einstellungen abschalten.
 
-Neue Versionen meldet der Launcher selbst. Die Menü-Taste in der Bibliothek installiert sie.
+Neue Versionen meldet der Launcher selbst. Die Menü-Taste öffnet die Einstellungen, dort installierst du sie.
 
 **Bitte nur 0.1.5 oder neuer verwenden.** Ältere Versionen haben eine Sicherheitslücke, über die andere Programme auf dem Gerät Adminrechte bekommen können.
 
 ## Steuerung
 
-| Taste | Wirkung |
+| Taste | Funktion |
 |---|---|
-| Claw-Taste oder View + Menü (1 s halten) | Schnellmenü im Spiel, sonst Bibliothek |
-| View + Y | Screenshot |
-| View + X | Clip der letzten 30 Sekunden (Hintergrundaufnahme in den Einstellungen einschalten) |
-| LB / RB | Tab wechseln |
-| A / B | Auswählen / Zurück |
+| Claw-Taste | Im Spiel Schnellmenü, sonst Bibliothek. Liegt das Schnellmenü auf der rechten Taste: wechselt zwischen Spiel und Bibliothek |
+| Rechte MSI-Taste | MSI-Menü oder Claw-Schnellmenü (in den Einstellungen wählbar) |
+| View + Menü (1 s halten) | Im Spiel Schnellmenü, sonst Bibliothek |
+| View + Y / View + X | Screenshot / Clip der letzten 30 Sekunden (Hintergrundaufnahme in den Einstellungen einschalten) |
+| LB / RB | Tab wechseln; RB auf der Spielseite: Erfolge |
+| A / B | Auswählen / zurück |
 | Y | Suchen; auf der Spielseite: Favorit |
 | X | Leistung (auf der Spielseite) |
+| Menü | Einstellungen; auf der Spielseite: Cover, Sammlungen, Einfrieren, Deinstallieren |
 
 Die ganze Liste steht im Launcher unter Einstellungen → Tastenkürzel.
 
@@ -64,10 +74,10 @@ Die ganze Liste steht im Launcher unter Einstellungen → Tastenkürzel.
 
 - **Getestet nur auf einem MSI Claw 8 AI+.** Der Launcher ändert Lüfterkurve, Leistungsgrenze und Ladegrenze des Geräts. Ab 0.1.7 sind diese Funktionen auf jedem anderen Gerät abgeschaltet. Benutzung auf eigene Gefahr.
 - Leistung und Auto-TDP brauchen die Hintergrunddienste von MSI Center M.
-- Lüfter, Ladegrenze, FPS-Messung und die Reparatur des MSI-Dienstes laufen über kleine Hilfsaufgaben mit Adminrechten. Der Launcher selbst und die Spiele laufen ohne.
+- Lüfter, Ladegrenze, FPS-Messung, die rechte MSI-Taste und die Reparatur des MSI-Dienstes laufen über kleine Hilfsaufgaben mit Adminrechten. Der Launcher selbst und die Spiele laufen ohne.
 - Beim Start übernimmt der Launcher die Claw-Taste (`msi-mcm:`-Links).
 - Es sind keine Spiele, ROMs, BIOS-Dateien oder Schlüssel enthalten.
-- Der Launcher fragt im Internet nur Cover und Spielinfos (Steam, libretro, mit eigenem Schlüssel SteamGridDB), Emulator-Downloads und eigene Updates ab.
+- Der Launcher geht ins Internet für Cover, Trailer und Spielinfos (Steam, libretro, mit eigenem Schlüssel SteamGridDB), mittlere Spielzeiten (SteamSpy), RetroAchievements mit verbundenem Konto, geteilte Profile (GitHub), Emulator-Downloads und eigene Updates. Keine Telemetrie.
 
 ## Ist das sicher?
 
