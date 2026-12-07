@@ -6,7 +6,7 @@ Full-screen game launcher for the **MSI Claw 8 AI+** on Windows 11. All your gam
 
 ### [⬇ Download the latest version](https://github.com/Pyresoul/claw-launcher-releases/releases/latest)
 
-![Start](images/en/start.png)
+![Start](images/start.jpg)
 
 ## Features
 
@@ -38,11 +38,9 @@ Full-screen game launcher for the **MSI Claw 8 AI+** on Windows 11. All your gam
 
 | Library | Game page |
 |---|---|
-| ![Library](images/en/library.png) | ![Game page](images/en/game-page.png) |
-| **Quick menu** | **Statistics** |
-| ![Quick menu](images/en/quick-menu.png) | ![Statistics](images/en/statistics.png) |
-| **Overlay** | **Settings** |
-| ![Overlay](images/en/overlay.png) | ![Settings](images/en/settings.png) |
+| ![Library](images/library.jpg) | ![Game page](images/game-page.jpg) |
+| **Quick menu** | **Achievements** |
+| ![Quick menu](images/quick-menu.jpg) | ![Achievements](images/achievements.jpg) |
 
 ## Installation
 
@@ -86,4 +84,4 @@ The full list is in the launcher under Settings → Shortcuts.
 - [VirusTotal result for 0.1.8](https://www.virustotal.com/gui/file/3106180c648965ddf27ebe5ab3b9160d505731d50327a4643f27b68d59a68f2c): 3 of 69 scanners flagged it on 7 December 2026 (CrowdStrike, MaxSecure, SecureAge). Their labels are generic and name no known malware, so these are probably false alarms, which are common for new unsigned installers. Microsoft, Kaspersky, BitDefender and ESET found nothing.
 - What runs with admin rights and why is listed in the [source README](https://github.com/Pyresoul/claw-launcher#what-it-does-to-your-device).
 
-The screenshots show an example library. Game artwork and trademarks belong to their respective owners. This is a private project and is not affiliated with MSI, Valve or any other company mentioned.
+The screenshots were taken on an MSI Claw 8 AI+. Game artwork and trademarks belong to their respective owners. This is a private project and is not affiliated with MSI, Valve or any other company mentioned.

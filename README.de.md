@@ -6,7 +6,7 @@ Vollbild-Launcher für den **MSI Claw 8 AI+** unter Windows 11. Alle Spiele an e
 
 ### [⬇ Neueste Version herunterladen](https://github.com/Pyresoul/claw-launcher-releases/releases/latest)
 
-![Start](images/de/start.png)
+![Start](images/start.jpg)
 
 ## Funktionen
 
@@ -38,11 +38,9 @@ Vollbild-Launcher für den **MSI Claw 8 AI+** unter Windows 11. Alle Spiele an e
 
 | Bibliothek | Spielseite |
 |---|---|
-| ![Bibliothek](images/de/library.png) | ![Spielseite](images/de/game-page.png) |
-| **Schnellmenü** | **Statistik** |
-| ![Schnellmenü](images/de/quick-menu.png) | ![Statistik](images/de/statistics.png) |
-| **Overlay** | **Einstellungen** |
-| ![Overlay](images/de/overlay.png) | ![Einstellungen](images/de/settings.png) |
+| ![Bibliothek](images/library.jpg) | ![Spielseite](images/game-page.jpg) |
+| **Schnellmenü** | **Erfolge** |
+| ![Schnellmenü](images/quick-menu.jpg) | ![Erfolge](images/achievements.jpg) |
 
 ## Installation
 
@@ -86,4 +84,4 @@ Die ganze Liste steht im Launcher unter Einstellungen → Tastenkürzel.
 - [VirusTotal-Ergebnis für 0.1.8](https://www.virustotal.com/gui/file/3106180c648965ddf27ebe5ab3b9160d505731d50327a4643f27b68d59a68f2c): 3 von 69 Scannern schlugen am 7. Dezember 2026 an (CrowdStrike, MaxSecure, SecureAge). Die Meldungen sind allgemein und nennen keine bekannte Schadsoftware, es sind also wahrscheinlich Fehlalarme, wie sie bei neuen, unsignierten Installern häufig sind. Microsoft, Kaspersky, BitDefender und ESET fanden nichts.
 - Was mit Adminrechten läuft und warum, steht in der [README des Quellcodes](https://github.com/Pyresoul/claw-launcher#what-it-does-to-your-device).
 
-Die Screenshots zeigen eine Beispiel-Bibliothek. Spielgrafiken und Marken gehören ihren jeweiligen Inhabern. Dies ist ein privates Projekt und hat keine Verbindung zu MSI, Valve oder anderen genannten Firmen.
+Die Screenshots sind auf einem MSI Claw 8 AI+ entstanden, mit englischer Oberfläche. Spielgrafiken und Marken gehören ihren jeweiligen Inhabern. Dies ist ein privates Projekt und hat keine Verbindung zu MSI, Valve oder anderen genannten Firmen.
