@@ -6,6 +6,10 @@ Full-screen game launcher for the **MSI Claw 8 AI+** on Windows 11. All your gam
 
 ### [⬇ Download the latest version](https://github.com/Pyresoul/claw-launcher-releases/releases/latest)
 
+[![Trailer](images/trailer.jpg)](https://github.com/Pyresoul/claw-launcher-releases/blob/main/trailer.mp4)
+
+*Trailer, 45 seconds, with sound. The RomM server, Xbox mode and Nintendo 64 are coming with the next version and are simulated in the video.*
+
 ![Start](images/start.jpg)
 
 ## Features

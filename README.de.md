@@ -6,6 +6,10 @@ Vollbild-Launcher für den **MSI Claw 8 AI+** unter Windows 11. Alle Spiele an e
 
 ### [⬇ Neueste Version herunterladen](https://github.com/Pyresoul/claw-launcher-releases/releases/latest)
 
+[![Trailer](images/trailer.jpg)](https://github.com/Pyresoul/claw-launcher-releases/blob/main/trailer.mp4)
+
+*Trailer, 45 Sekunden, mit Ton. RomM-Server, Xbox-Modus und Nintendo 64 kommen mit der nächsten Version und sind im Video nachgestellt.*
+
 ![Start](images/start.jpg)
 
 ## Funktionen
